@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "meowmayo-general",
+	"version": "${version}",
+	"name": "MeowMayo General",
+	"description": "mowma!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/meowmayo-general/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"dev.meowmayo.mmgeneral.MeowMayoGeneral"
+		],
+		"client": [
+			"dev.meowmayo.mmgeneral.MeowMayoGeneralClient"
+		]
+	},
+	"mixins": [
+		"meowmayo-general.mixins.json",
+		{
+			"config": "meowmayo-general.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*",
+        "meowmayo-core": ">=1.0.1-26.1.2"
+    }
+}
