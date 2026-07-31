@@ -46,7 +46,7 @@ public class BackpackTracker {
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> { // still using tick events cuz im a monkey who doesnt change things
             if (!inInv || viewing == -1 || container == null) return;
-            if (!(client.screen instanceof AbstractContainerScreen)) {
+            if (!(client.gui.screen() instanceof AbstractContainerScreen)) {
                 stopTracking();
                 return;
             }
